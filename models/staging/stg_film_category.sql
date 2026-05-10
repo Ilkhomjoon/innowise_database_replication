@@ -1,0 +1,1 @@
+select film_id, category_id from {{ source('pagila', 'film_category') }}
